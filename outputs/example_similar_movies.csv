@@ -1,0 +1,31 @@
+query_title,movieId,title,genres,similarity
+"Matrix, The",6365,"Matrix Reloaded, The (2003)",Action|Adventure|Sci-Fi|Thriller|IMAX,0.848027348744872
+"Matrix, The",6934,"Matrix Revolutions, The (2003)",Action|Adventure|Sci-Fi|Thriller|IMAX,0.815534388274452
+"Matrix, The",6790,Avalon (2001),Drama|Fantasy|Sci-Fi,0.5764521384750924
+"Matrix, The",2105,Tron (1982),Action|Adventure|Sci-Fi,0.5697244379891505
+"Matrix, The",2672,"Thirteenth Floor, The (1999)",Drama|Sci-Fi|Thriller,0.5533837220337297
+"Matrix, The",141383,Terminal Justice (1996),Action|Sci-Fi|Thriller,0.5303340969483056
+"Matrix, The",176575,Game Box 1.0 (2004),Horror|Sci-Fi,0.5227333403197348
+"Matrix, The",2600,eXistenZ (1999),Action|Sci-Fi|Thriller,0.5036764020756405
+"Matrix, The",158159,The Nostalgist (2014),Action|Adventure|Fantasy|Sci-Fi,0.49218805279941935
+"Matrix, The",1037,"Lawnmower Man, The (1992)",Action|Horror|Sci-Fi|Thriller,0.48842561829553865
+Toy Story,3114,Toy Story 2 (1999),Adventure|Animation|Children|Comedy|Fantasy,0.9002202897071875
+Toy Story,2355,"Bug's Life, A (1998)",Adventure|Animation|Children|Comedy,0.8104866760894252
+Toy Story,78499,Toy Story 3 (2010),Adventure|Animation|Children|Comedy|Fantasy|IMAX,0.7402429187549683
+Toy Story,157296,Finding Dory (2016),Adventure|Animation|Comedy,0.72775878170318
+Toy Story,4886,"Monsters, Inc. (2001)",Adventure|Animation|Children|Comedy|Fantasy,0.7154934591569453
+Toy Story,6377,Finding Nemo (2003),Adventure|Animation|Children|Comedy,0.7055526783583614
+Toy Story,8961,"Incredibles, The (2004)",Action|Adventure|Animation|Children|Comedy,0.698140042703934
+Toy Story,95856,Knick Knack (1989),Animation|Children,0.695519617604013
+Toy Story,103141,Monsters University (2013),Adventure|Animation|Comedy,0.6803659426198402
+Toy Story,175831,Lou (2017),Animation,0.6732280313495211
+Dark Knight,33794,Batman Begins (2005),Action|Crime|IMAX,0.7159772648205925
+Dark Knight,91529,"Dark Knight Rises, The (2012)",Action|Adventure|Crime|IMAX,0.6240754674337677
+Dark Knight,5611,"Four Feathers, The (2002)",Adventure|War,0.45240033650766687
+Dark Knight,42015,Casanova (2005),Action|Adventure|Comedy|Drama|Romance,0.42721077444641176
+Dark Knight,27073,Two Hands (1999),Comedy|Crime|Thriller,0.4195451710401794
+Dark Knight,3213,Batman: Mask of the Phantasm (1993),Animation|Children,0.4108511588980621
+Dark Knight,7372,Ned Kelly (2003),Drama,0.39070016150766274
+Dark Knight,4299,"Knight's Tale, A (2001)",Action|Comedy|Romance,0.37881509238630406
+Dark Knight,1377,Batman Returns (1992),Action|Crime,0.36099085465508296
+Dark Knight,48780,"Prestige, The (2006)",Drama|Mystery|Sci-Fi|Thriller,0.317210231683142

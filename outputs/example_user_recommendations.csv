@@ -1,0 +1,11 @@
+user_id,movie_id,title,genres,profile_similarity
+41906,33493,Star Wars: Episode III - Revenge of the Sith (2005),Action|Adventure|Sci-Fi,0.40039682592251746
+41906,48394,"Pan's Labyrinth (Laberinto del fauno, El) (2006)",Drama|Fantasy|Thriller,0.3987030553628058
+41906,1748,Dark City (1998),Adventure|Film-Noir|Sci-Fi|Thriller,0.37819493779777935
+41906,76251,Kick-Ass (2010),Action|Comedy,0.37675547966003253
+41906,89745,"Avengers, The (2012)",Action|Adventure|Sci-Fi|IMAX,0.37427922005136904
+41906,1199,Brazil (1985),Fantasy|Sci-Fi,0.37029759773267346
+41906,4878,Donnie Darko (2001),Drama|Mystery|Sci-Fi|Thriller,0.3672919200539849
+41906,1732,"Big Lebowski, The (1998)",Comedy|Crime,0.3663036691282511
+41906,57669,In Bruges (2008),Comedy|Crime|Drama|Thriller,0.36536274035378
+41906,272525,Doctor Strange in the Multiverse of Madness (2022),Action|Adventure|Fantasy,0.3594485021282008

@@ -1,0 +1,8 @@
+{
+  "precision_at_k": 0.0749,
+  "recall_at_k": 0.075,
+  "k": 10,
+  "min_rating": 4.0,
+  "holdout_frac": 0.3,
+  "n_users_evaluated": 259
+}

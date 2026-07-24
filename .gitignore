@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+.pytest_cache/
+data/tags.csv
+data/ratings.csv
